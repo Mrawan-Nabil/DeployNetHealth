@@ -1,0 +1,186 @@
+{
+  "_AuthLayout-BPk6-4_W.js": {
+    "file": "assets/AuthLayout-BPk6-4_W.js",
+    "name": "AuthLayout",
+    "imports": [
+      "resources/js/app.ts"
+    ]
+  },
+  "_BaseInput-BTgf3w_x.js": {
+    "file": "assets/BaseInput-BTgf3w_x.js",
+    "name": "BaseInput",
+    "imports": [
+      "resources/js/app.ts"
+    ]
+  },
+  "_MultiStepForm-CkSv2EiU.js": {
+    "file": "assets/MultiStepForm-CkSv2EiU.js",
+    "name": "MultiStepForm",
+    "imports": [
+      "_BaseInput-BTgf3w_x.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "__plugin-vue_export-helper-DlAUqK2U.js": {
+    "file": "assets/_plugin-vue_export-helper-DlAUqK2U.js",
+    "name": "_plugin-vue_export-helper"
+  },
+  "_logo-DWDsDN8d.js": {
+    "file": "assets/logo-DWDsDN8d.js",
+    "name": "logo",
+    "assets": [
+      "assets/logo-DCIQzgso.png"
+    ]
+  },
+  "resources/js/app.ts": {
+    "file": "assets/app-djw6sVl9.js",
+    "name": "app",
+    "src": "resources/js/app.ts",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/pages/Home.vue",
+      "resources/js/pages/Login.vue",
+      "resources/js/pages/RegisterClinic.vue",
+      "resources/js/pages/RegisterDoctor.vue",
+      "resources/js/pages/RegisterPatient.vue",
+      "resources/js/pages/RegisterPharmacy.vue",
+      "resources/js/pages/RegisterRole.vue",
+      "resources/js/pages/Welcome.vue"
+    ],
+    "css": [
+      "assets/app-C7JPLisF.css"
+    ]
+  },
+  "resources/js/assets/logo.png": {
+    "file": "assets/logo-DCIQzgso.png",
+    "src": "resources/js/assets/logo.png"
+  },
+  "resources/js/assets/logo3.png": {
+    "file": "assets/logo3-BOl2BzWH.png",
+    "src": "resources/js/assets/logo3.png"
+  },
+  "resources/js/assets/male-surgeon-using-digital-tablet-operation-room.jpg": {
+    "file": "assets/male-surgeon-using-digital-tablet-operation-room-BGfI1G1y.jpg",
+    "src": "resources/js/assets/male-surgeon-using-digital-tablet-operation-room.jpg"
+  },
+  "resources/js/pages/Home.vue": {
+    "file": "assets/Home-DSsn8JyF.js",
+    "name": "Home",
+    "src": "resources/js/pages/Home.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_logo-DWDsDN8d.js",
+      "__plugin-vue_export-helper-DlAUqK2U.js"
+    ],
+    "css": [
+      "assets/Home-Cd0RMhqK.css"
+    ],
+    "assets": [
+      "assets/male-surgeon-using-digital-tablet-operation-room-BGfI1G1y.jpg",
+      "assets/logo3-BOl2BzWH.png"
+    ]
+  },
+  "resources/js/pages/Login.vue": {
+    "file": "assets/Login-BHqtGoDW.js",
+    "name": "Login",
+    "src": "resources/js/pages/Login.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_BaseInput-BTgf3w_x.js",
+      "_logo-DWDsDN8d.js",
+      "_AuthLayout-BPk6-4_W.js",
+      "__plugin-vue_export-helper-DlAUqK2U.js"
+    ],
+    "css": [
+      "assets/Login-rZ5ut-w3.css"
+    ]
+  },
+  "resources/js/pages/RegisterClinic.vue": {
+    "file": "assets/RegisterClinic-DIwUTolK.js",
+    "name": "RegisterClinic",
+    "src": "resources/js/pages/RegisterClinic.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_BaseInput-BTgf3w_x.js",
+      "_AuthLayout-BPk6-4_W.js",
+      "_MultiStepForm-CkSv2EiU.js",
+      "__plugin-vue_export-helper-DlAUqK2U.js"
+    ],
+    "css": [
+      "assets/RegisterClinic-B66CEkTT.css"
+    ]
+  },
+  "resources/js/pages/RegisterDoctor.vue": {
+    "file": "assets/RegisterDoctor-DfrIPvi0.js",
+    "name": "RegisterDoctor",
+    "src": "resources/js/pages/RegisterDoctor.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_BaseInput-BTgf3w_x.js",
+      "_AuthLayout-BPk6-4_W.js",
+      "_MultiStepForm-CkSv2EiU.js",
+      "__plugin-vue_export-helper-DlAUqK2U.js"
+    ],
+    "css": [
+      "assets/RegisterDoctor-dnu2mb9U.css"
+    ]
+  },
+  "resources/js/pages/RegisterPatient.vue": {
+    "file": "assets/RegisterPatient-DlQSVOVZ.js",
+    "name": "RegisterPatient",
+    "src": "resources/js/pages/RegisterPatient.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_BaseInput-BTgf3w_x.js",
+      "_AuthLayout-BPk6-4_W.js",
+      "_MultiStepForm-CkSv2EiU.js"
+    ],
+    "css": [
+      "assets/RegisterPatient-C9z-D1Kb.css"
+    ]
+  },
+  "resources/js/pages/RegisterPharmacy.vue": {
+    "file": "assets/RegisterPharmacy-BXJ_EK8x.js",
+    "name": "RegisterPharmacy",
+    "src": "resources/js/pages/RegisterPharmacy.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_BaseInput-BTgf3w_x.js",
+      "_AuthLayout-BPk6-4_W.js",
+      "_MultiStepForm-CkSv2EiU.js",
+      "__plugin-vue_export-helper-DlAUqK2U.js"
+    ],
+    "css": [
+      "assets/RegisterPharmacy-DEOLa0d7.css"
+    ]
+  },
+  "resources/js/pages/RegisterRole.vue": {
+    "file": "assets/RegisterRole-CO6EPIF-.js",
+    "name": "RegisterRole",
+    "src": "resources/js/pages/RegisterRole.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_AuthLayout-BPk6-4_W.js",
+      "__plugin-vue_export-helper-DlAUqK2U.js"
+    ],
+    "css": [
+      "assets/RegisterRole-CQ7CbPNw.css"
+    ]
+  },
+  "resources/js/pages/Welcome.vue": {
+    "file": "assets/Welcome-Dg72BFn5.js",
+    "name": "Welcome",
+    "src": "resources/js/pages/Welcome.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts"
+    ]
+  }
+}
